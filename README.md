@@ -167,14 +167,6 @@ This project helped in understanding:
 
 ---
 
-## Reference
-
-Base guide used during the project:
-
-- https://github.com/raunak51299/Smitch-SmartBulb-Hacking
-
----
-
 ## Disclaimer
 
 This project is for educational and research purposes only.
